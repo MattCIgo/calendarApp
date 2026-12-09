@@ -3,7 +3,6 @@ from django.contrib.auth.models import UserManager, BaseUserManager, AbstractUse
 from django.core.validators import MinLengthValidator
 import datetime, random
 
-#TODO: __str__ methods
 
 #TODO: make user_id longer
 """
