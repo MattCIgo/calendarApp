@@ -45,7 +45,6 @@ class UserManager(BaseUserManager):
 
 """
   UserNote Model and related classes
-  #TODO: Probably need more descriptive destinctions between notes (note name, etc)
 """
 class UserNote(models.Model):
   note_id = models.AutoField(primary_key=True)
